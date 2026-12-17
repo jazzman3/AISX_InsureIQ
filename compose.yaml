@@ -1,0 +1,12 @@
+services:
+  insureiq:
+    build: .
+    env_file: .env
+    environment:
+      INSUREIQ_DB: /app/data/insureiq.sqlite
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["insuredata:/app/data"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  insuredata:

@@ -1,0 +1,90 @@
+{
+  "cases": 4,
+  "documents": 5,
+  "tasks": 2,
+  "reviews": 1,
+  "route_evaluation": {
+    "count": 4,
+    "matches": 4,
+    "agreement": 1.0
+  },
+  "case_types": {
+    "claim": 2,
+    "submission": 2
+  },
+  "routes": {
+    "automate": 2,
+    "escalate": 1,
+    "review": 1
+  },
+  "pending_reviews": 1,
+  "benchmark": {
+    "synthetic": true,
+    "records": 2400,
+    "train": 1440,
+    "calibration_records": 480,
+    "test": 480,
+    "auc": 0.6774471642414902,
+    "pr_auc": 0.3958523553006913,
+    "brier": 0.15601915663745164,
+    "uncalibrated_brier": 0.15354506453691766,
+    "log_loss": 0.4884183834422988,
+    "baseline_auc": 0.5,
+    "random_forest_auc": 0.6279552757386557,
+    "poisson_deviance": 0.9972753178159893,
+    "gamma_deviance": 0.31828552585979236,
+    "calibration": [
+      {
+        "predicted": 0.0648096892165342,
+        "observed": 0.13333333333333333
+      },
+      {
+        "predicted": 0.08613010048204067,
+        "observed": 0.06666666666666667
+      },
+      {
+        "predicted": 0.1049270349438473,
+        "observed": 0.18333333333333332
+      },
+      {
+        "predicted": 0.12266536902888846,
+        "observed": 0.16666666666666666
+      },
+      {
+        "predicted": 0.14388987033085873,
+        "observed": 0.11666666666666667
+      },
+      {
+        "predicted": 0.17659859062412495,
+        "observed": 0.25
+      },
+      {
+        "predicted": 0.2227483958241,
+        "observed": 0.31666666666666665
+      },
+      {
+        "predicted": 0.3289965734223561,
+        "observed": 0.45
+      }
+    ],
+    "diagnostic_slices": {
+      "low_document_count": {
+        "n": 207,
+        "brier": 0.1589625754989503
+      },
+      "higher_document_count": {
+        "n": 273,
+        "brier": 0.15378733354466698
+      }
+    },
+    "mean_expected_frequency": 0.6799940602817839,
+    "mean_expected_severity": 1568.6137445054171,
+    "gate_pass": true,
+    "seed": 42,
+    "gate_note": "Fixed synthetic release acceptance test; do not tune against this test set."
+  },
+  "estimated_labor_value_usd": 3500.0,
+  "reviewer_verified_estimate_usd": 3500.0,
+  "mode": "synthetic/reference only"
+}
+{'valid': True}
